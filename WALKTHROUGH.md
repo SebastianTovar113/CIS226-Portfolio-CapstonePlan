@@ -1,4 +1,4 @@
-# Written walkthrough (equivalent to the 60-90 second screencast)
+# Written walkthrough 
 
 1. **Help:** `./disk-watchdog.sh --help` prints usage and the exit codes; `echo $?` shows 0.
 2. **Normal run:** `./disk-watchdog.sh --input testdata/df-ok.txt` prints
